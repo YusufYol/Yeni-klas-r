@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 442,
+                "title": "LEWIS HAMILTON, KATAR'DA GEÇİŞ FIRSATI BEKLEMİYOR!",
+                "cat": "formula 1",
+                "date": "2026-11-29 12:43",
+                "content": "Katar Grand Prix'si sıralama turlarında dokuzuncu sırada kalan Ferrari pilotu Lewis Hamilton, pazar günkü yarışta geçiş yapmanın oldukça zor olacağını belirterek seyircileri monoton bir mücadelenin beklediğini ifade etti.<br><br>Cumartesi günü gerçekleştirilen sıralama seansında Mercedes pilotları ilk çizgiyi kapatırken, George Russell pole pozisyonunun sahibi oldu ve Kimi Antonelli ikinci sırayı aldı. İkinci çizgide McLaren pilotları yer alırken, Red Bull sürücüleri onların hemen arkasında sıralandı. Ferrari cephesi ise beklentilerin uzağında kaldığı bir seansı geride bıraktı; Charles Leclerc yarışa yedinci cepten başlama hakkı kazanırken, Lewis Hamilton ancak dokuzuncu sırayı elde edebildi.<br><br>Yarışta ön sıralara tırmanma şansı olup olmadığına dair Sky Sports F1 mikrofonlarına konuşan yedi kez dünya şampiyonu, pistin karakteristiği nedeniyle pek iyimser bir tablo çizmedi. Hamilton, \"Burası pek fazla geçiş yapabileceğiniz bir pist değil. Bu yüzden yarış açısından pek heyecan verici olduğunu düşünmüyorum. Geçmiş yıllara bakarsanız neredeyse hiç geçiş olmadığını görürsünüz. DRS kullanıldığı dönemlerde bile çok fazla geçiş yapılmıyordu. Büyük olasılıkla sadece bir araç kuyruğu göreceksiniz.\" ifadelerini kullandı.<br><br>Pistin zorlayıcı yapısına rağmen mücadeleyi bırakmayacağının altını çizen deneyimli sürücü, \"Ama bir şeyi istiyorsanız, mutlaka bir yolunu bulursunuz. Ben de pozisyon kazanmak için elimden gelen her şeyi yapacağım.\" diyerek puan savaşında pes etmeyeceğini vurguladı.<br><br>Sezonun bitimine yalnızca iki yarış kala pilotlar klasmanında kritik bir mücadele yaşanıyor. 267 puanla üçüncü basamakta bulunan İngiliz pilot, 304 puanla ikinci sıradaki Max Verstappen'i takip ederken, arkasında yer alan George Russell ve Lando Norris ikilisiyle arasındaki üç puanlık farkı korumaya çalışacak.",
+                "img": "Resimler/Formula 1 Haberler/1795945418530_IMG_1634.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 441,
                 "title": "2026 KATAR GP SIRALAMA TURLARINDA POLE POZİSYONU GEORGE RUSSELL’IN",
                 "cat": "formula 1",
