@@ -9084,6 +9084,16 @@ const APP_DATA = {
     "motogp": {
         "news": [
             {
+                "id": 443,
+                "title": "ALEX MARQUEZ SAĞLIK SORUNU NEDENİYLE VALENSİYA GP’DEN ÇEKİLDİ",
+                "cat": "motogp",
+                "date": "2026-11-29 12:47",
+                "content": "Gresini Racing sürücüsü Alex Marquez, yaşadığı şiddetli bronş spazmı nedeniyle hastaneye kaldırılmasının ardından MotoGP sezonunun final yarışı olan Valensiya Grand Prix’sine katılamayacak.<br><br>Hafta sonunun başından bu yana yüksek ateş ve ses kaybıyla mücadele eden İspanyol pilot, cuma günkü basın toplantılarında yer alamamıştı. Buna rağmen cumartesi günü piste çıkan 30 yaşındaki sürücü, sıralama turlarında dördüncü en iyi zamanı elde etmiş ve sprint yarışını altıncı sırada noktalamıştı. Ancak pazar sabahı semptomlarının ağırlaşması ve nefes darlığı yaşaması üzerine Marquez’in tedavi altına alınmasına karar verildi.<br><br>26 turluk ana yarışın startı öncesinde konuyla ilgili resmi bir duyuru yayımlayan Gresini ekibi, şu ifadeleri kullandı: \"Alex Marquez sezonun son mücadelesini kaçıracak. Şiddetli bir bronş spazmı, sürücümüzün pistten ayrılarak 9 de Octubre Hastanesi'ne kaldırılmasına neden oldu.\"<br><br>Bu beklenmedik gelişme, Alex Marquez’in 2023 yılından bu yana bünyesinde yer aldığı Gresini’ye pist üstünde veda etmesine engel oldu. İtalyan ekibiyle geçirdiği dönemde dört MotoGP zaferine ulaşan ve 2025 sezonunu dünya ikincisi olarak tamamlayan İspanyol sürücü, gelecek yıl KTM adına yarışacak. Marquez’in salı günü gerçekleştirilecek sezon sonu testlerinde yeni takımıyla piste çıkıp çıkamayacağı ise sağlık durumunun seyrine göre netleşecek.<br><br>Alex Marquez, bu çekilme kararıyla birlikte ağabeyi Marc Marquez’in MotoGP kariyerindeki son yarışında da pistte yer alamayacak. Portekiz’de sekizinci MotoGP şampiyonluğunu garantiledikten sonra Valensiya’da emeklilik kararını duyuran Marc Marquez, bu kararını hafta sonu öncesinde yalnızca kardeşiyle paylaştığını belirtmişti.",
+                "img": "Resimler/MotoGP Haberler/1795945625091_IMG_1635.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 439,
                 "title": "VALENSİYA’DA ŞOK ANLAR: MARQUEZ’İN MOTORU STARTTA ALEV ALDI, SPRINT ZAFERİ BEZZECCHI’NİN OLDU!",
                 "cat": "motogp",
