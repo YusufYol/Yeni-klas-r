@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 446,
+                "title": "GEORGE RUSSELL, KATAR'DA GÜVENLİK ARACI ÇIKARILMAMASINA TEPKİ GÖSTERDİ",
+                "cat": "formula 1",
+                "date": "2026-11-29 21:01",
+                "content": "Mercedes pilotu George Russell, takım arkadaşı Kimi Antonelli'nin ardından ikinci sırada noktaladığı Katar Grand Prix'sinin ardından yarış yönetiminin kararlarını eleştirdi. İngiliz sürücü, mücadelenin ilk turunda piste saçılan parçalar nedeniyle aracının hasar gördüğünü belirterek en azından sanal güvenlik aracının devreye alınması gerektiğini savundu.<br><br>Yaşanan durumun sezon genelindeki gidişatın bir özeti niteliğinde olduğunu vurgulayan Russell, \"Listeye eklenecek bir başka şey daha… Bu durum aslında bu yılın tamamını özetliyor. Virajı döndüğümde pistte her yerde parça olduğunu görmek bence kesinlikle kabul edilemezdi\" sözleriyle tepkisini dile getirdi.<br><br>Piste yayılan kalıntıların üzerinden geçmek zorunda kalan ve bu temas sonucunda aracının tabanında hasar meydana gelen Russell, sorunun etkisini o an hissettiğini aktardı. Podyum sonucuna rağmen yaşananlardan dolayı hayal kırıklığı duyduğunu belirten deneyimli pilot, \"Parçaların üzerinden geçer geçmez aracın oldukça sert bir darbe aldığını hissettim ve bir şeylerin yolunda olmadığını anladım. Bu gerçekten üzücüydü. Elbette podyumda olduğum için mutluyum ama bu şekilde olmamalıydı\" ifadelerini kullandı.<br><br>Hafta sonu boyunca güçlü bir performans sergileyen Mercedes ekibinin ve yarışı kazanan takım arkadaşı Kimi Antonelli'nin hakkını teslim eden Russell, zorlu geçen sezonun tamamlanmasını beklediğini de gizlemedi. İngiliz sürücü açıklamalarını, \"Kimi inanılmaz bir iş çıkardı. Takım bu hafta sonu araç konusunda harika bir iş yaptı, gerçekten olağanüstüydü. Ancak bu yılı geride bırakmayı sabırsızlıkla bekliyorum, umarım o zamana kadar dayanabiliriz\" diyerek noktaladı.",
+                "img": "Resimler/Formula 1 Haberler/1795975268358_IMG_1641.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 445,
                 "title": "2026 KATAR GRAND PRIX'SİNDE ZAFER KIMI ANTONELLI'NİN, MERCEDES'TEN DUBLE",
                 "cat": "formula 1",
