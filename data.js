@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 449,
+                "title": "ESTEBAN OCON, AMR26 KOKPİTİNE SIĞAMADIĞI İÇİN ASTON MARTIN İLE PİSTE ÇIKAMAYACAK",
+                "cat": "formula 1",
+                "date": "2026-12-01 14:37",
+                "content": "Formula 1’de sezon finali öncesi Lance Stroll’un sakatlığıyla sarsılan Aston Martin, acil durum planında beklenmedik bir fiziksel engelle karşılaştı. Takımın piste çıkarmayı planladığı Esteban Ocon, bacak boyu nedeniyle AMR26’nın içine sığamadı.<br><br>Katar Grand Prix’sinde yaşadığı sırt sakatlığı sebebiyle Abu Dabi’deki sezon finaline çıkıp çıkamayacağı belirsizliğini koruyan Lance Stroll, Aston Martin cephesinde alarm zillerinin çalmasına neden oldu. Hafta sonu yapılacak yarış öncesinde B planını devreye sokan İngiliz ekibi, yedek pilotu Jack Crawford ile birlikte Esteban Ocon’u da adaylar arasına eklemişti.<br><br>Kasım ortasında Haas ile yollarını ayıran Fransız pilotun, geçtiğimiz günlerde Silverstone’daki Aston Martin fabrikasını ziyaret ederek üçüncü pilotluk görevi için el sıkıştığı öne sürülmüştü. Hatta Ocon’un, sezon sonu Abu Dabi testlerinde direksiyona geçmek üzere koltuk ölçüsü verdiği biliniyordu.<br><br>Ancak İngiliz gazeteci Adam Cooper’ın paylaştığı bilgilere göre fabrikadaki süreç hiç de planlandığı gibi gitmedi. Yapılan koltuk uyumu denemelerinde, uzun bacak yapısına sahip olan Ocon’un AMR26’nın dar kokpitine sığamadığı ortaya çıktı. Bu gelişmeyle birlikte Fransız sürücünün hem Stroll’un yerine yarışma hem de sezon sonrası testlerde Aston Martin aracını kullanma ihtimali tamamen rafa kalktı.<br><br>Yaşanan bu kriz yalnızca bu sezonun kapanışıyla sınırlı kalmayabilir. Paddokta konuşulanlara göre Ocon’un, takımın 2027 sezonunda yarıştıracağı AMR27 modeline uyum sağlayıp sağlayamayacağı da büyük bir belirsizlik taşıyor. Fransız pilotun gelecek yılın aracına da yerleşememesi durumunda yedek pilotluk görevini üstlenmesi imkânsız hale gelecek. Bu tablo, Aston Martin ile Ocon arasında kurulan iş birliğinin henüz başlamadan son bulabileceği yorumlarına yol açıyor.",
+                "img": "Resimler/Formula 1 Haberler/1796125063205_IMG_1669.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 447,
                 "title": "ASTON MARTIN’İ ZORLAYAN BATARYA SORUNU 2027’YE DE YANSIYABİLİR",
                 "cat": "formula 1",
