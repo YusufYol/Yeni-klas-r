@@ -9114,6 +9114,16 @@ const APP_DATA = {
     "motogp": {
         "news": [
             {
+                "id": 448,
+                "title": "PEDRO ACOSTA'NIN VALENSİYA PADOĞUNA VARIŞINI WADA KONTROLÜ GECİKTİRDİ",
+                "cat": "motogp",
+                "date": "2026-12-01 11:49",
+                "content": "Yeni takımı Ducati ile ilk testine çıkmaya hazırlanan Pedro Acosta, Dünya Anti-Doping Ajansı'nın (WADA) pazartesi günü yaptığı plansız kontrol çağrısı nedeniyle Valensiya padoğuna birkaç saat gecikmeli ulaştı.<br><br>Pazartesi sabahı piste geçmeye hazırlanan İspanyol sürücüyü, salı günü gerçekleşecek ilk Ducati Desmosedici GP testinin detaylarını görüşmek üzere takım çalışanları garajda bekliyordu. Acosta'nın bu testte, Bologna merkezli üreticinin 2027 sezonu için geliştirdiği yeni 850cc prototip motosikletini ilk kez denemesi planlanıyor.<br><br>Ancak sabah saatlerinde WADA'dan gelen rutin doping testi çağrısı, Acosta'nın programında kısa süreli bir aksamaya yol açtı. Sürücüden, A3 otoyolu üzerindeki pist girişine yakın bir otele giderek kontrole katılması istendi.<br><br>MotoGP'de anti-doping süreçleri, Uluslararası Motosiklet Federasyonu (FIM) tarafından WADA'nın Dünya Anti-Doping Kodu doğrultusunda yürütülüyor. Kayıtlı Test Havuzu'nda (RTP) yer alan elit sporcular, yarış dışı dönemlerde habersiz yapılacak testler için konum bilgilerini düzenli olarak paylaşmakla yükümlü.<br><br>Sporcular; ikamet adreslerini, antrenman noktalarını, seyahat planlarını ve yarış takvimlerini ADAMS (Anti-Doping Yönetim Sistemi) üzerinden bildiriyor. Ayrıca her gün için, doping kontrolüne hazır bulunacakları 60 dakikalık bir zaman dilimi belirlemeleri gerekiyor.<br><br>Pazartesi sabahı yapılan bildirimin ardından bir saat içinde belirlenen otele ulaşan Acosta'nın kimlik doğrulaması doping kontrol görevlisi tarafından yapıldı. İşlem süresince görevlinin eşlik ettiği sürücüden, test kapsamına uygun olarak idrar ve/veya kan örneği alındı. Acosta'nın huzurunda mühürlenen numuneler, incelenmek üzere WADA onaylı bir laboratuvara gönderildi.<br><br>Kontrolün herhangi bir aksaklık olmadan tamamlanmasının ardından Pedro Acosta, salı günkü ilk sürüşü öncesinde pazartesi öğleden sonra Ducati garajına katılarak takım arkadaşları ve mühendislerle bir araya geldi.",
+                "img": "Resimler/MotoGP Haberler/1796114943092_IMG_1667.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 444,
                 "title": "2026 MOTOGP VALENSİYA GP: SEZON FİNALİNİ RAUL FERNANDEZ KAZANDI, MARC MARQUEZ KARİYERİNE PODYUMLA VEDA ETTİ",
                 "cat": "motogp",
