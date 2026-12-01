@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 451,
+                "title": "LEWIS HAMILTON: \"SEZONUN BİTMESİNİ VE EVDE OLMAYI SABIRSIZLIKLA BEKLİYORUM\"",
+                "cat": "formula 1",
+                "date": "2026-12-01 16:38",
+                "content": "Ferrari pilotu Lewis Hamilton, altıncı sırada noktaladığı Katar Grand Prix'sinin ardından 2026 Formula 1 takviminin yarattığı fiziksel ve zihinsel yorgunluğa dikkat çekerek sezonun sona ermesini beklediğini ifade etti.<br><br>2026 yılına güçlü bir giriş yapan ve Barselona'da damalı bayrağı ilk sırada gören deneyimli pilot, yaz tatilinin ardından Ferrari'nin rakiplerine kıyasla yaşadığı performans kaybıyla birlikte zorlu bir sürece girdi. Pilotlar klasmanında dördüncü sırada bulunan ve ocak ayında 42 yaşına girecek olan Hamilton, Katar'daki zorlu hafta sonunun ardından dinlenme ihtiyacını gizlemedi.<br><br>Yarış sonrası açıklamalarda bulunan İngiliz pilot, fizyoterapisti Angela Cullen ile yaşadığı diyaloğu şu sözlerle aktardı:<br><br>\"Az önce Angela ile konuşuyordum. O gerçekten harika biri ve 10 yıldır benimle. Bugün ona, 'Tanrım, bunu nasıl hâlâ yapabildiğimi bilmiyorum' dedim. O da 'Avustralya'daki ilk yarışımızı hatırlıyorum, o zaman da aynı şeyi söylemiştin!' diye karşılık verdi. O dönem emekli olacağımı düşünmüş.\"<br><br>Yoğun yarış temposunun yıl sonuna doğru vücut üzerinde yarattığı etkiye değinen Hamilton, fiziksel olarak yıprandığını belirtti:<br>\"Yılın bu dönemine geldiğinizde kas ve kilo kaybedip tamamen bitkin düşüyorsunuz. Vücudunuzun her yerinde ağrılar oluyor. Bu gerçekten çok yıpratıcı.\"<br><br>Ailesine ve ev ortamına duyduğu özlemi de dile getiren Ferrari sürücüsü, sözlerini şöyle tamamladı:<br><br>\"Uzun süredir evden uzaktayım ve ailemi özledim. Artık sezonun bitmesini, Noel’i, evde geçireceğim zamanı ve kendi yatağımda uyumayı sabırsızlıkla bekliyorum. Sabah kalkıp işe gitmek zorunda olmadığım günleri özledim.\"",
+                "img": "Resimler/Formula 1 Haberler/1796132321101_IMG_1678.webp",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 449,
                 "title": "ESTEBAN OCON, AMR26 KOKPİTİNE SIĞAMADIĞI İÇİN ASTON MARTIN İLE PİSTE ÇIKAMAYACAK",
                 "cat": "formula 1",
