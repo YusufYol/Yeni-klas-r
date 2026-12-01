@@ -9124,6 +9124,16 @@ const APP_DATA = {
     "motogp": {
         "news": [
             {
+                "id": 450,
+                "title": "MOTOGP’DE 850CC DEVRİ RESMEN AÇILDI: VALENSİYA’DA İLK LİDER MARC MARQUEZ",
+                "cat": "motogp",
+                "date": "2026-12-01 14:42",
+                "content": "MotoGP dünyasında uzun süredir beklenen 850cc dönemi, Salı günü İspanya’nın Valensiya kentinde düzenlenen testlerle start aldı. 2027 sezonunun resmî başlangıcı niteliğindeki bu organizasyonda yeni nesil prototipler ilk kez kamuya açık olarak piste çıktı.<br><br>Üreticiler daha önce kapalı kapılar ardında kapsamlı geliştirme sürüşleri yapmış olsa da Ricardo Tormo Pisti, 850cc motorların ilk genel sınavına ev sahipliği yaptı. Yerel saatle 10.00’da yeşil ışığın yanmasına rağmen pistteki soğuk hava nedeniyle ilk 15 dakika boyunca garajlardan çıkan olmadı.<br><br>Valensiya’nın serin asfaltına ilk adımı atan isim LCR’nin tecrübeli pilotu Johann Zarco oldu. Honda’nın yeni RC214V modeliyle ikinci kez sürüş yapan Fransız sürücü, açılış turunda 1:33.427’lik bir derece kaydetti ve ilerleyen turlarda temposunu yaklaşık iki saniye aşağı çekti.<br><br>Zarco’nun ardından piste çıkan ikinci isim ise 2026 sezonundaki takım arkadaşı Diogo Moreira oldu. Moreira, 2027’deki transferi öncesinde fabrika Honda takımıyla ilk kez piste çıkarak yeni ekibine ısınma fırsatı buldu.<br><br>Testin ilk yarım saatinde pistte sakin bir görüntü hâkimken, havanın ısınmaya başlamasıyla birlikte hareketlilik arttı ve 2027 sezonunun dikkat çeken transferleri ilk kez yeni renkleriyle piste çıktı.<br><br>Pecco Bagnaia, fabrika Aprilia takımıyla ilk sürüşünü gerçekleştirdi. Noale merkezli ekipteki koltuğunu Bagnaia’ya devreden Jorge Martin, yeni Yamaha M1 ile ilk kez piste çıktı. Pedro Acosta, Ducati GP27 ile çıktığı ilk sürüşte 1:30.382’lik dereceyle liderliği ele geçirdi ve garaja oldukça keyifli döndü.<br><br>Fabrika Ducati’siyle piste çıkmak için ikinci saatin başını bekleyen Marc Marquez, üzerinde az sayıda kırmızı detay barındıran tamamen siyah bir GP27 ile sürüş yaptı. Motosikleti daha önce Brno ve Spielberg’de test etmiş olmanın avantajını kullanan İspanyol yıldız, hızla tempo kazanarak Pedro Acosta’yı 0.260 saniye geride bıraktı ve zirveye yerleşti.<br><br>Aprilia adına piste çıkan Marco Bezzecchi ise Acosta’dan çok küçük bir farkla daha hızlı bir tur atarak iki fabrika Ducati pilotunun arasına girmeyi başardı. Testin ilk 90 dakikalık bölümü geride kalırken, zaman tablosunun zirvesindeki isim Marc Marquez oldu.",
+                "img": "Resimler/MotoGP Haberler/1796125362619_IMG_1670.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 448,
                 "title": "PEDRO ACOSTA'NIN VALENSİYA PADOĞUNA VARIŞINI WADA KONTROLÜ GECİKTİRDİ",
                 "cat": "motogp",
