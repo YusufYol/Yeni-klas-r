@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 452,
+                "title": "MERCEDES, ABU DABİ GP İLK ANTRENMANINDA RUSSELL’IN YERİNE FREDERIK VESTI’YE ŞANS VERECEK",
+                "cat": "formula 1",
+                "date": "2026-12-02 15:27",
+                "content": "Mercedes, 2026 Formula 1 sezonunun final yarışı olan Abu Dabi Grand Prix’sinin ilk antrenman seansında kadroda değişikliğe gideceğini duyurdu. Takımdan yapılan resmi açıklamaya göre, hafta sonunun açılış seansında George Russell’ın aracını yedek pilot Frederik Vesti kullanacak.<br><br>Danimarkalı sürücü, bu görevlendirmeyle birlikte sezon boyunca W17 ile dördüncü kez bir antrenman seansında piste çıkmış olacak. Vesti, 2026 takviminin geride kalan bölümünde Barselona ve Budapeşte hafta sonlarında dünya şampiyonu Kimi Antonelli’nin, Meksika’da ise yine George Russell’ın yerine direksiyon başına geçmişti.<br><br>FIA yönetmelikleri gereği tüm takımların, bir sezon içinde her iki asıl pilotunun koltuğunu ikişer kez olmak üzere toplamda dört defa bir çaylak sürücüye devretmesi gerekiyor. Mercedes, Abu Dabi’deki bu hamlesiyle 2026 sezonu için zorunlu tutulan çaylak pilot kotasını eksiksiz şekilde tamamlamış olacak.",
+                "img": "Resimler/Formula 1 Haberler/1796214467817_IMG_1705.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 451,
                 "title": "LEWIS HAMILTON: \"SEZONUN BİTMESİNİ VE EVDE OLMAYI SABIRSIZLIKLA BEKLİYORUM\"",
                 "cat": "formula 1",
