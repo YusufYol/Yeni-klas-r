@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 453,
+                "title": "LEWIS HAMILTON 2027 HEDEFİNİ AÇIKLADI: \"BİR SONRAKİ ADIM ŞAMPİYONLUK\"",
+                "cat": "formula 1",
+                "date": "2026-12-03 15:59",
+                "content": "Sezonun final yarışı olan Abu Dabi Grand Prix'si öncesinde 2026 yılını değerlendiren Lewis Hamilton, Ferrari ile geçirdiği ikinci sezonda takımlar klasmanını ikinci sırada tamamlamaya hazırlanırken gözünü 2027 şampiyonluğuna dikti. Yedi kez dünya şampiyonu pilot, zirveye ulaşmak için özellikle düzlük performansı ve yarış içi kararlarda gelişim göstermeleri gerektiğini vurguladı.<br><br>Galibiyet göremedikleri ve podyumda nadiren yer alabildikleri 2025 sezonunu dördüncü sırada kapatan İtalyan ekibinin bu yıl büyük bir ivme yakaladığını belirten Hamilton, hem fabrika tarafındaki işleyişin hem de pist üstündeki hafta sonu verimliliğinin gözle görülür biçimde arttığına dikkat çekti.<br><br>Deneyimli pilot, geride kalan süreci şu sözlerle özetledi: “Olumlu bir yıldı, büyük bir gelişim kaydettik. Elbette kusursuz değildi, zaten hiçbir sezon gerçekten kusursuz olmaz. Ancak geçen yıl şampiyonayı galibiyetsiz dördüncü bitirdiğimiz düşünüldüğünde, bu yıl takım olarak topladığımız puanlar ve attığımız ortak adımlar harika diyebilirim. Arka plandaki işleyişimiz çok daha iyiydi, yarış hafta sonlarında çok daha verimli çalıştık.”<br><br>Aracın temel yapısının güçlü olduğunu ifade eden Britanyalı sürücü, 2027 sezonunda rakiplerle aradaki farkı kapatmak adına geliştirilmesi gereken başlıkları net bir şekilde sıraladı: “Takım, aracın temelleri üzerinde harika bir iş çıkardı. Elbette düzlüklerdeki verimliliğimiz üzerinde hala çalışıyoruz, gelecek yıl rakiplerle aradaki farkı kapatmak için odaklandığımız alan tam olarak burası. Ayrıca yarış anındaki kararlarımızda daha istikrarlı olmaya da odaklanmalıyız.”<br><br>Kariyerinde Mercedes ile geçirdiği ikinci sezonda şampiyonluğa ulaştığını hatırlatan Hamilton, Maranello'daki yoğun çalışma temposuna ve takımla kurduğu güçlü bağa güveniyor. 2025'teki zorlu sürecin bugünkü başarının zeminini hazırladığını belirten Hamilton, hedeflerine olan inancını şu ifadelerle dile getirdi:<br><br>“Hâlâ bir şeyler inşa ediyoruz, birlikte büyümeye devam ediyoruz. Fabrikadaki herkes gece gündüz demeden çalışıyor ve aracı ileriye taşıma konusunda bu yıl büyük adımlar attık. Geçen yıl bizim için acı verici bir temel atma yılıydı. Bu yıl o temelin üzerine inşa ederek ikinci olduk. Bir sonraki adımsa şampiyonluk ve şampiyon olabileceğimize inanmasaydım burada olmazdım.”",
+                "img": "Resimler/Formula 1 Haberler/1796302775775_IMG_1723.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 452,
                 "title": "MERCEDES, ABU DABİ GP İLK ANTRENMANINDA RUSSELL’IN YERİNE FREDERIK VESTI’YE ŞANS VERECEK",
                 "cat": "formula 1",
