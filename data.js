@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 456,
+                "title": "2026 ABU DABİ GP 2. ANTRENMAN: YAS MARİNA'DA CUMA GÜNÜNÜN EN HIZLISI LANDO NORRIS",
+                "cat": "formula 1",
+                "date": "2026-12-04 17:33",
+                "content": "Formula 1'de 2026 Abu Dabi Grand Prix'si hafta sonunun ikinci antrenman seansı, Lando Norris'in liderliğiyle sona erdi. Yas Marina Pisti'nde hava sıcaklığının 26, asfalt sıcaklığının ise 31 derece ölçüldüğü seansın sonunda, ilk antrenmanın lideri Max Verstappen ikinci sırada kalırken George Russell üçüncülüğü elde etti.<br><br>Seansın başlamasıyla birlikte piste ilk çıkan ekipler Haas ve onları takip eden Cadillac pilotları oldu. İlk hızlı turların atıldığı dakikalarda Oscar Piastri 1:26.064'lük derecesiyle zaman tablosunun başına geçerken, takım arkadaşı Lando Norris'in tur zamanı pist sınırlarını ihlal ettiği gerekçesiyle iptal edildi.<br><br>Zaman zaman yaşanan pist dışına taşmalar dışında genel olarak sorunsuz ilerleyen seansta, kısa süreli sarı bayraklar da sürüş temposunu aksatmadı. Yarım saat geride bırakılırken direksiyon başında vites artıran Norris, 1:25.178'lik derecesiyle liderliği ele geçirdi. Son 20 dakikalık bölüme girildiğinde Arvid Lindblad dışındaki tüm sürücüler en az 15 turu geride bırakmış durumdaydı ve Norris zirvedeki yerini korumaya devam ediyordu.<br><br>Cuma gününün son seansındaki en kritik an ise bitime beş dakika kala yaşandı. Telsiz üzerinden aracında güç kaybı olduğunu bildiren Lance Stroll, düşük tempoyla pite yöneldi. Bu sırada arkasından yüksek hızla gelen Oscar Piastri, Aston Martin pilotuna çarpmamak için ani bir manevra yapmak zorunda kaldı. İki pilot arasındaki bu yakın temas tehlikesinin seans sonrasında incelemeye alınacağı açıklandı.<br><br>Damalı bayrakla birlikte Lando Norris, Max Verstappen ve George Russell'ın oluşturduğu ilk üçü sırasıyla Charles Leclerc ve Kimi Antonelli takip etti. Isack Hadjar günü altıncı sırada tamamlarken, ilk 10'un geri kalanı Oscar Piastri, Lewis Hamilton, Pierre Gasly ve Nico Hülkenberg şeklinde oluştu.",
+                "img": "Resimler/Formula 1 Haberler/1796394768538_IMG_1745.webp",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 455,
                 "title": "MAX VERSTAPPEN'DEN EMEKLİ OLAN MARC MARQUEZ'E ÖVGÜ: \"KENDİ ŞARTLARIYLA VEDA ETMESİ EN GÜZELİ\"",
                 "cat": "formula 1",
