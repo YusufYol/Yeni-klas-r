@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 454,
+                "title": "2026 ABU DABİ GP 1. ANTRENMAN: VERSTAPPEN YAS MARİNA'DA İLK SEANSI LİDER TAMAMLADI, LECLERC İKİNCİ",
+                "cat": "formula 1",
+                "date": "2026-12-04 13:45",
+                "content": "Formula 1'de 2026 Abu Dabi Grand Prix'si hafta sonu, Yas Marina Pisti'nde gerçekleştirilen ilk antrenman seansıyla başladı. Bir saat süren seansın sonunda zirvenin sahibi Red Bull pilotu Max Verstappen oldu.<br><br>Seans, takımların genç ve yedek pilotlara şans vermesiyle dikkat çekti. Mercedes'te George Russell'ın aracını Frederik Vesti devralırken, Red Bull'da Isack Hadjar'ın yerine Ayumu Iwasa piste çıktı. Aston Martin ise her iki koltuğunu da Jak Crawford ve Stoffel Vandoorne'a emanet etti. Bu seans, Vandoorne'un 2018 yılından bu yana katıldığı ilk antrenman seansı olarak kayıtlara geçti.<br><br>Hava sıcaklığının 28, pist sıcaklığının ise 39 derece ölçüldüğü koşullarda yeşil ışıkların yanmasıyla birlikte pilotların büyük bölümü vakit kaybetmeden piste çıktı. İlk turların ardından 1:27.895'lik dereceye ulaşan Max Verstappen liderliği ele geçirdi. Seansın bu bölümünde Rafael Camara yaşadığı yakıt problemi nedeniyle garaja dönmek zorunda kalırken, Cadillac pilotları henüz zaman turu kaydetmemişti.<br><br>Genel olarak sorunsuz ve sakin ilerleyen seansın yarısına gelindiğinde Verstappen, derecesini 1:27.166'ya çekerek ilk sıradaki yerini korudu. Bu aşamada Hollandalı pilotu en yakından takip eden isim, takım arkadaşı Hadjar'ın koltuğunda oturan Ayumu Iwasa oldu.<br><br>Seansın bitimine 10 dakika kala temposunu artıran Ferrari pilotları, Verstappen'in hemen arkasına yerleşerek ikinci ve üçüncü sıraları aldı. Kalan dakikalarda liderlik el değiştirmedi ve orta hamur lastiklerle 1:26.381'lik tur atan Max Verstappen, ilk antrenman seansını zirvede noktaladı.<br><br>Yumuşak lastiklerle piste çıkan Ferrari pilotları Charles Leclerc önderliğinde ikinci ve üçüncü sıraları elde ederken, Oscar Piastri seansı dördüncü sırada tamamladı. Red Bull ile güçlü bir performans sergileyen Ayumu Iwasa beşinci olurken, Kimi Antonelli'nin liderlik ettiği Mercedes ikilisi altıncı ve yedinci sıralarda yer aldı.",
+                "img": "Resimler/Formula 1 Haberler/1796381145381_IMG_1399.webp",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 453,
                 "title": "LEWIS HAMILTON 2027 HEDEFİNİ AÇIKLADI: \"BİR SONRAKİ ADIM ŞAMPİYONLUK\"",
                 "cat": "formula 1",
