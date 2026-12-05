@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 461,
+                "title": "ABU DABİ'DE SEZONUN SON POLE POZİSYONU ISACK HADJAR'IN OLDU",
+                "cat": "formula 1",
+                "date": "2026-12-05 19:10",
+                "content": "Formula 1'de 2026 sezonunun kapanış yarışı olan Abu Dabi Grand Prix'si öncesinde sıralama turları Yas Marina Pisti'nde tamamlandı. Tüm seanslar boyunca üstün bir performans sergileyen Red Bull pilotu Isack Hadjar, 1:23.956'lık derecesiyle sezonun son pole pozisyonunun sahibi oldu.<br>Sıralama turlarının ilk bölümünde (Q1) piste ilk çıkan ekipler Aston Martin, Williams ve Cadillac oldu. Zaman turlarının başlamasıyla birlikte 1:24.544'lük derece kaydeden Isack Hadjar, seans sonuna kadar geçilemedi ve ilk bölümü lider tamamladı. Takım arkadaşı Max Verstappen 1:24.635 ile ikinci, George Russell ise üçüncü sırada yer aldı. İlk bölümün ardından Rafael Camara, Fernando Alonso, Lance Stroll, Valtteri Bottas, Sergio Perez ve Pierre Gasly seansa veda etti.<br><br>İkinci bölüm (Q2) başladıktan kısa bir süre sonra Gabriel Bortoleto'nun aracını pist üstünde durdurmasıyla kırmızı bayrak sallandı. Yaklaşık beş dakikalık aranın ardından yeniden başlayan seansta ilk olarak Lewis Hamilton 1:24.578 ile liderliğe yükseldi, ardından Oscar Piastri 1:24.360 ile zirveyi devraldı. Ancak son sözü yine Hadjar söyledi ve 1:24.110'luk tur zamanıyla Q2'yi de ilk sırada bitirdi. Verstappen ikinci, Piastri üçüncü olurken; Nico Hülkenberg, Franco Colapinto, Oliver Bearman, Carlos Sainz ve Gabriel Bortoleto son bölüme kalamayan isimler oldu.<br><br>Pole pozisyonunun belirlendiği son bölümde (Q3) ilk denemelerin ardından 1:23.956 ile zirveye oturan Hadjar, avantajı eline geçirdi. Aynı bölümde dördüncü sırada kalan Max Verstappen ise aracında hiç yol tutuşu olmadığından şikayet etti. Pilotların son hakları için piste çıkmasının ardından liderlik el değiştirmedi ve damalı bayrak sallandığında Hadjar pole pozisyonunu garantiledi. Seans sonunda Kimi Antonelli ikinci sırayı alırken, takım arkadaşı George Russell üçüncü cebin sahibi oldu.<br><br>2026 Abu Dabi Grand Prix'si, 6 Aralık Pazar günü Türkiye saati ile 16.00'da başlayacak.",
+                "img": "Resimler/Formula 1 Haberler/1796487010950_IMG_1801.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 460,
                 "title": "FRED VASSEUR: \"HAMILTON TAKIM PATRONU DEĞİL ANCAK ÖNERİLERİ TAKIMA KATKI SAĞLIYOR\"",
                 "cat": "formula 1",
