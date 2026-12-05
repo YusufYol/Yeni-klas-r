@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 458,
+                "title": "ABU DABİ'DE SON ANTRENMANIN LİDERİ LANDO NORRIS OLDU",
+                "cat": "formula 1",
+                "date": "2026-12-05 14:37",
+                "content": "Formula 1’de 2026 sezonunun final yarışı olan Abu Dabi Grand Prix’si öncesinde üçüncü ve son antrenman seansı tamamlandı. McLaren pilotu Lando Norris, 1:24.902’lik derecesiyle sezonun son antrenman seansını zirvede noktalayan isim oldu.<br><br>Bir saatlik seans oldukça sakin başladı ve ilk 15 dakikalık bölümde hiçbir pilot piste çıkmadı. Sessizliği bozan isimler Racing Bulls pilotları, Nico Hülkenberg ve Camara oldu. Arvid Lindblad’ın 1:27.386 ile ilk zaman turunu kaydetmesinin ardından pistteki hareketlilik arttı. Mercedes pilotu Kimi Antonelli 1:26.463 ile liderliği alırken, takım arkadaşı George Russell küçük bir farkla ikinci, Oscar Piastri üçüncü, Lando Norris ise dördüncü sıraya yerleşti.<br><br>Seansın ikinci yarısında yumuşak lastiklerle piste çıkan Isack Hadjar, 1:26.223 ile zirveye otursa da Piastri 1:26.214’lük turuyla bu dereceye hemen yanıt verdi. Kısa süre sonra tempo artıran Max Verstappen, 1:25.983 ile ilk sıraya yükseldi. Hadjar, bir sonraki denemesinde son sektörün en iyi derecesini elde etmesine rağmen ilk sektörde zaman kaybetti ve takım arkadaşı Verstappen’in 0.083 saniye gerisinde ikinci sırada kaldı. Hollandalı pilot ilerleyen turlarda derecesini 1:25.905’e çekti. Seansın 40. dakikasında ise ön gruptaki tüm isimler garaja dönerek son denemeler öncesi hazırlık yaptı.<br><br>Yaklaşık beş dakikalık aranın ardından piste geri dönen pilotlar sıralama turları simülasyonlarına hız verdi. George Russell 1:25.062 ile liderliği alırken, Oscar Piastri 0.042 saniye geriden ikinci sıraya çıktı. Ancak son sözü orta sektörde en iyi zamanı kaydeden Lando Norris söyledi. 1:24.902’lik turuyla Russell’ı geride bırakan Britanyalı pilot, seansın en hızlı ismi oldu.<br><br>Son 10 dakikaya girilirken Ferrari cephesinde Charles Leclerc 1:25.472 ile altıncı sıraya yükseldi. Takım arkadaşı Lewis Hamilton’ın Leclerc’ten yaklaşık yarım saniye daha hızlı bir tur atmasıyla Monakolu pilot yedinci basamağa geriledi. Seansın kapanış dakikalarında ise Max Verstappen aracının yol tutuşundan memnun olmadığını telsizden dile getirdi. Verstappen, “Aracı döndürmek imkânsız, o kadar dengesiz hissettiriyor ki zorlayamıyorum” ifadelerini kullandı.<br><br>Kalan dakikalarda üst sıralarda herhangi bir değişiklik yaşanmadı. Lando Norris seansı ilk sırada tamamlarken, George Russell 0.160 saniye farkla ikinci, Oscar Piastri ise liderin 0.202 saniye gerisinde üçüncü oldu.",
+                "img": "Resimler/Formula 1 Haberler/1796470659537_IMG_1786.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 456,
                 "title": "2026 ABU DABİ GP 2. ANTRENMAN: YAS MARİNA'DA CUMA GÜNÜNÜN EN HIZLISI LANDO NORRIS",
                 "cat": "formula 1",
