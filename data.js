@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 459,
+                "title": "LANCE STROLL, ABU DABİ'DE PİASTRI'Yİ ENGELLEDİĞİ İÇİN KINAMA CEZASI ALDI",
+                "cat": "formula 1",
+                "date": "2026-12-05 15:05",
+                "content": "Aston Martin pilotu Lance Stroll, Abu Dabi Grand Prix’sinin ikinci antrenman seansında McLaren pilotu Oscar Piastri ile yaşadığı tehlikeli anın ardından hakemler tarafından kınama cezasına çarptırıldı. Bu karar, Kanadalı pilotun bu sezon aldığı ikinci kınama cezası oldu.<br><br>Yas Marina Pisti’nde gerçekleştirilen seansta teknik aksaklıklarla mücadele eden 18 numaralı aracın pilotu, ilk virajın hemen ardından gaz pedalında ciddi bir problem yaşadı. Yaşanan arıza nedeniyle pist dışına çıkan Stroll, düşük hızda piste geri döndüğü esnada yaşadığı hayal kırıklığıyla direksiyonuna vurdu. Bu hamle sırasında yanlışlıkla pit yolu hız sınırlayıcısını devreye sokan Stroll’ün aracı aniden belirgin şekilde yavaşladı.<br><br>O sırada hızlı turunda olan ve arkadan yüksek süratle yaklaşan 81 numaralı McLaren’in pilotu Oscar Piastri, iki araç arasındaki büyük hız farkı nedeniyle zor bir durumda kaldı. Pisti ortalayarak yarış çizgisinde ilerleyen Stroll, Piastri’nin kendisini sol taraftan geçeceğini öngörerek sağa doğru yönelip pist dışına çıkmaya çalıştı. Ancak Piastri geçiş manevrasını çoktan sağ taraftan yapmaya karar vermişti. Önündeki Aston Martin’e arkadan çarpmaktan kaçınmak isteyen Avustralyalı pilot, daha da sağa kırmak zorunda kalarak yüksek hızla pist dışındaki çim alandan geçti.<br><br>Seansın ardından olayı mercek altına alan FIA hakemleri, yaşananların potansiyel olarak tehlikeli bir durum yarattığına hükmetti. Hakem heyeti, inceleme sonucunda bu tür ihlallerde standart olarak uygulanan resmî uyarı yerine, durumun ciddiyeti göz önünde bulundurularak Stroll’e sürüşe ilişkin kınama cezası verilmesine karar verdi.",
+                "img": "Resimler/Formula 1 Haberler/1796472330643_IMG_1787.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 458,
                 "title": "ABU DABİ'DE SON ANTRENMANIN LİDERİ LANDO NORRIS OLDU",
                 "cat": "formula 1",
