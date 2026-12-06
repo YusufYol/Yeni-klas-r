@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 462,
+                "title": "ABU DABİ GRAND PRIX’Sİ 2040 YILINA KADAR FORMULA 1 TAKVİMİNDE YER ALACAK",
+                "cat": "formula 1",
+                "date": "2026-12-06 13:44",
+                "content": "Formula 1 yönetimi, 2026 sezonunun final yarışı öncesinde Yas Marina Pisti ile sözleşme yenilediğini resmen açıkladı. İmzalanan yeni anlaşma doğrultusunda Abu Dabi Grand Prix’si, en az 2040 sezonunun sonuna kadar dünya şampiyonasının bir parçası olmaya devam edecek.<br><br>İlk kez 2009 yılında takvime dahil olan organizasyon, bu uzun vadeli uzatmayla birlikte Formula 1 tarihindeki varlığını 30 yılın üzerine çıkarmış olacak. Yeni sözleşme döneminin dikkat çeken bir diğer detayı ise isim sponsorluğu oldu; yarışın yeni dönemdeki isim sponsorluğunu Abu Dabi Hükümeti’nin yatırım platformu L’Imad üstlenecek.<br><br>Formula 1 Başkanı ve CEO’su Stefano Domenicali, yeni sözleşmenin iki taraf arasındaki sağlam iş birliğinin bir göstergesi olduğunu vurguladı. Domenicali açıklamasında, \"2009’da takvime katıldığından bu yana Abu Dabi Grand Prix’si sporumuzun en ikonik mücadelelerinden biri haline geldi. Ortaklığımızı 2040 yılına kadar uzatma kararımız, karşılıklı güvene ve sporumuzun geleceğine dair ortak hedeflere dayanan ilişkimizin güçlü bağını yansıtıyor\" ifadelerine yer verdi.<br><br>Yarışın organizatörü Ethara’nın CEO’su Saif Rashid Al Noaimi de sözleşmenin Abu Dabi Hükümeti’nin uzun vadeli stratejik vizyonunun bir sonucu olduğuna dikkat çekti. Al Noaimi, önümüzdeki dönemde hem yarış hafta sonunun kalite standartlarını hem de organizasyona duyulan küresel ilgiyi daha üst bir seviyeye taşımayı hedeflediklerini belirtti.<br><br>Anlaşmayı değerlendiren bir diğer isim olan FIA Başkanı Mohammed Ben Sulayem ise bir Birleşik Arap Emirlikleri vatandaşı olarak bu gelişmeden duyduğu gururu dile getirdi. Ben Sulayem, \"Birleşik Arap Emirlikleri motor sporlarına olan uzun vadeli bağlılığıyla neler başarılabileceğini gösterdi. Bu etki genç yeteneklere fırsatlar sunarak Orta Doğu’daki yeni nesillere ilham veriyor\" şeklinde konuştu.",
+                "img": "Resimler/Formula 1 Haberler/1796553888142_IMG_1804.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 461,
                 "title": "ABU DABİ'DE SEZONUN SON POLE POZİSYONU ISACK HADJAR'IN OLDU",
                 "cat": "formula 1",
