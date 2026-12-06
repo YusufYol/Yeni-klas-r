@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 464,
+                "title": "LANDO NORRIS HAKEM İNCELEMESİNDE: TAKIMLAR ŞAMPİYONASINDA ÜÇÜNCÜLÜK EL DEĞİŞTİREBİLİR",
+                "cat": "formula 1",
+                "date": "2026-12-06 18:28",
+                "content": "Formula 1 sezonunun Yas Marina Pisti’nde koşulan final yarışı Abu Dabi Grand Prix’sinin ardından, dördüncü sırada finiş gören Lando Norris hakkında hakem incelemesi başlatıldı. İngiliz pilot, yarışın sondan bir önceki turunda pist dışına çıkarak avantaj elde ettiği şüphesiyle yarış sonrası komiserlerin gündemine alındı.<br><br>Yarışın son bölümünde Mercedes pilotu George Russell ile dördüncülük için yakın bir mücadele içine giren Norris, pistin dar firkete virajında sınırların dışına taşarak rakibinin önünde piste döndü. Son turda yerini kısa süreliğine Russell’a kaptıran McLaren pilotu, yaptığı geç bir atakla pozisyonunu yeniden alarak damalı bayrağı dördüncü sırada gördü.<br><br>Yarışın mevcut sonuçlarına göre Oscar Piastri’nin ikinciliği ve Norris’in dördüncülüğü, McLaren’ın takımlar şampiyonasını üçüncü sırada tamamlamasını sağlamıştı. Ancak inceleme sonucunda Norris’e bir ceza verilmesi ve İngiliz pilotun klasmanda beşinciliğe gerilemesi durumunda, takımlar şampiyonasındaki üçüncülük koltuğu Red Bull’a geçecek.<br><br>Yarış içerisinde pist limitlerini ihlal ettiği gerekçesiyle daha önce siyah-beyaz bayrakla uyarılan Norris’e olası bir beş saniyelik zaman cezası uygulanması, yalnızca puan tablosunu değil finansal dengeleri de etkileyecek. Hakemlerin vereceği karar, McLaren ile Red Bull arasındaki yaklaşık 11 milyon dolarlık ödül parası farkının kime gideceğini belirleyecek.",
+                "img": "Resimler/Formula 1 Haberler/1796570879121_IMG_1815.webp",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 463,
                 "title": "2026 ABU DABİ GP: VERSTAPPEN SEZON FİNALİNDE ZAFERE ULAŞTI, MCLAREN TAKIMLAR ŞAMPİYONASI’NDA ÜÇÜNCÜ OLDU",
                 "cat": "formula 1",
