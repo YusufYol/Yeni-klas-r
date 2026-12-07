@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 466,
+                "title": "LANDO NORRIS’E VERİLEN BEŞ SANİYELİK CEZA MCLAREN’İ ŞAMPİYONADA DÖRDÜNCÜLÜĞE İNDİRDİ",
+                "cat": "formula 1",
+                "date": "2026-12-07 12:25",
+                "content": "Abu Dabi Grand Prix’sinin ardından hakem heyetinin açıkladığı beş saniyelik zaman cezası, Lando Norris’i beşinci sıraya düşürürken McLaren’in markalar klasmanında üçüncülüğü kaybetmesine yol açtı.<br><br>Yas Marina’daki sezon kapanış yarışında George Russell’ın 6 ve 7. viraj şikanının içinden atak yaptığı sırada pist dışına çıkan Norris, telsiz üzerinden pozisyonu iade edip etmemesi gerektiğini sordu. Yarış mühendisi Will Joseph’in devam etme yönündeki mesajının ardından çizgisini koruyan McLaren sürücüsü, final turunda Russell’ın geçişine engel olamasa da 9. viraja uzanan düzlükte rakibini yeniden geride bırakarak finishi dördüncü sırada gördü.<br><br>Yarış sonrasında yapılan incelemede hakem kurulu, Norris’in temas riskinden kaçınmak amacıyla pist dışına taştığını not düştü. Ancak İngiliz pilotun piste 1,1 saniye önde döndüğü, ardından tempoyu düşürerek farkı 0,3 saniyeye çekmesine karşın pozisyonel üstünlüğünü sürdürdüğü kaydedildi.<br><br>Kurul kararında, Russell’ın takip eden turda yaptığı geçişin bilinçli bir yer iadesinden ziyade yarış koşullarında gerçekleştiğine dikkat çekildi ve kalıcı avantaj elde edildiğine hükmedildi. Norris’in zaman kazanımının bir kısmını geri verme girişimi göz önünde bulundurularak cezanın beş saniyelik zaman cezası şeklinde uygulandığı belirtildi.<br><br>Cezanın uygulanmasıyla birlikte yarış sıralamasında beşinciliğe inen ve iki puan kaybeden Norris’in bu kaybı, McLaren’in tablosunu doğrudan etkiledi. Woking temsilcisi, Red Bull’un bir puan gerisinde kalarak takımlar şampiyonasını dördüncü sırada tamamladı.<br><br>Bu sıralama değişikliği McLaren açısından yaklaşık 10 milyon dolarlık ödül gelirinin kaçırılması anlamına gelirken, gelecek sezon için teknik hazırlık tarafında telafi unsurları da getirdi. Dördüncülükle birlikte takımın önümüzdeki yıl rüzgar tünelinde yüzde beş daha fazla test süresine ve 100 ek CFD simülasyonuna sahip olacağı aktarıldı.",
+                "img": "Resimler/Formula 1 Haberler/1796635542998_IMG_1870.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 465,
                 "title": "LECLERC, FERRARI’DEKİ PERFORMANS KAYBINI DEĞERLENDİRDİ: “HENÜZ ÇÖZEMEDİĞİMİZ BÜYÜK BİR SORUN VAR”",
                 "cat": "formula 1",
