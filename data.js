@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 469,
+                "title": "VERSTAPPEN ABU DABİ’DE 12. VİRAJDAKİ GEÇİŞLERİNİN SIRRINI VE YAŞADIĞI SORUNU ANLATTI",
+                "cat": "formula 1",
+                "date": "2026-12-08 16:44",
+                "content": "Max Verstappen, 2026 sezonunun kapanış yarışı olan Abu Dabi Grand Prix’sinde elde ettiği galibiyetin ardından, 12. virajdaki ataklarının temelinde batarya enerjisi yönetiminin yattığını dile getirdi. Oscar Piastri’nin 1,672 saniye önünde damalı bayrağı görerek bu yılki beşinci birinciliğini kazanan Hollandalı pilot, bu bölümde rakip sürücülerin enerjilerini harcamasını fırsat bilerek, daha fazla batarya gücüyle üstünlük kurduğunu söyledi. Önceki virajlarda rakibine yaklaşan Verstappen, 12. virajın iç kısmına yöneldiği geç ve net ataklarla rakiplerini şaşırttı.<br><br>Yarış haftasını galibiyetle noktalasa da 29 yaşındaki sürücü için süreç pek de pürüzsüz ilerlemedi. Yarış öncesinden itibaren Red Bull garajında bazı aksaklıklarla uğraştıklarını ifade eden Verstappen, yarışın ortasında ortaya çıkan direksiyon kaynaklı bir problem yüzünden finişi göremeden yarış dışı kalma ihtimaliyle karşı karşıya geldiğini belirtti.<br><br>Yaşadığı zorlukları değerlendiren Verstappen şu ifadeleri kullandı: “Açıkçası sadece yarış değil, tüm hafta sonu zaten biraz zordu.”<br><br>“Araçtaki bazı parçalar olması gerektiği gibi çalışmıyordu ve bu durum yarışta daha da kötüleşti. Sonra aniden direksiyon kolonunda bir esneme mi oldu, tam olarak ne olduğunu bilmiyorum ama bir sorun hissettim.”<br><br>“Bu tarz bir esnemeler olduğunda aracı hissetmek ve arkadan kaymayı kontrol etmek çok zorlaşıyor. Bu yüzden duruma hızlıca adapte olmam gerekti. İtiraf etmem gerekirse orta sektör gerçekten çok zordu.”<br><br>“Takım da bir yandan bana ‘Şunu dene, bunu dene’ diyerek çok iyi tavsiyeler veriyor, yol gösteriyordu. Bu yüzden bence elde ettiğimiz zafer, tüm takımın ortak çabasıyla kazanıldı. Gerçekten herkesle gurur duyuyorum.”<br><br>Direksiyon tarafında yaşanan ve viraj girişlerinde arka kısmın kayma eğilimini dizginlemeyi güçleştiren bu arızanın detayına ilişkin Red Bull cephesinden henüz resmi bir açıklama yapılmadı. Tüm bunlara rağmen damalı bayrağı ilk sırada geçen Verstappen, ekibine moral veren bir kapanış yaparken; yarış sonrasında Lando Norris’e verilen ceza da Red Bull’un markalar klasmanını üçüncü sırada tamamlamasını sağladı.",
+                "img": "Resimler/Formula 1 Haberler/1796737478681_IMG_1925.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 468,
                 "title": "2027 FORMULA 1 SEZONU MİLANO’DA BAŞLIYOR: F1 THE SHOW VE ETKİNLİK TAKVİMİ AÇIKLANDI",
                 "cat": "formula 1",
