@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 468,
+                "title": "2027 FORMULA 1 SEZONU MİLANO’DA BAŞLIYOR: F1 THE SHOW VE ETKİNLİK TAKVİMİ AÇIKLANDI",
+                "cat": "formula 1",
+                "date": "2026-12-08 13:54",
+                "content": "Formula 1, 2027 sezonunun resmi açılış organizasyonunu 18 Şubat’ta İtalya’nın Milano kentinde düzenleyecek. \"F1 The Show\" adıyla gerçekleştirilecek ana etkinlikte 22 pilot ile 11 takım patronu sahnede bir araya gelirken, yeni sezon araç tasarımlarının yanı sıra müzik ve eğlence gösterileri de izleyiciyle buluşacak. Organizasyonun biletleri ise 10 Aralık itibarıyla satışa sunulacak.<br><br>Unipol Dome’da yapılacak ana gösterinin çevresine yayılan yan etkinlikler, taraftarlara çok yönlü bir program sunacak. 18-20 Şubat tarihleri arasında Allianz MiCo fuar merkezinde kurulacak ücretsiz F1 FanFest alanında ziyaretçiler, takımları ve pilotları daha yakından tanıma, seriyi keşfetme ve interaktif alanlarda vakit geçirme imkânı bulacak.<br><br>17-20 Şubat günlerinde Milano Otomobil Kulübü binasında kapılarını açacak Casa F1 ise Formula 1 tarihine odaklanan bir sergi ile birlikte sosyalleşme alanı olarak kurgulanacak. Gösteri sunucuları, konuklar ve programın diğer ayrıntılarının önümüzdeki haftalarda duyurulması bekleniyor.<br><br>Formula 1 Başkanı ve CEO’su Stefano Domenicali, Milano’daki organizasyonun kapsamına dikkat çekerek şu ifadeleri kullandı:<br><br>\"F1 Live Milan, taraftarlar için özel bir etkinlik olacak. Her zaman insanları bir araya getirdik ve büyük projelerden çekinmedik. Şimdi ise taraftarlara üç gün boyunca farklı etkinlikler sunarak çıtayı daha da yükseltiyoruz. Binlerce kişi Formula 1'i daha yakından tanıma, perde arkasına göz atma ve sporun atmosferini hissetme fırsatı bulacak.\"<br><br>Domenicali, ana akşamın niteliğini ise şu sözlerle anlattı:<br><br>\"Etkinliğin en önemli bölümü, daha önce düzenlediğimiz organizasyonlardan hiçbirine benzemeyen, unutulmaz bir akşam olacak. Formula 1'in tamamı taraftarlar için bir araya gelecek; 22 pilotun ve 11 takım patronunun tamamı sahneye çıkacak. Müzisyenlerin, sanatçıların performansları ve başka eğlence etkinlikleri de izleyicileri bekliyor.\"<br><br>Şehrin seçilme nedenini de değerlendiren Domenicali, açıklamalarını şöyle tamamladı:<br><br>\"Milano; tutkuya, stile ve yaratıcılığa değer veren, kendine özgü atmosferi olan bir şehir. Formula 1 ile uzun yıllara dayanan bir bağı var. Bu nedenle 2027 sezonunu açmak ve bu tür etkinlikleri yeni bir seviyeye taşımak için ideal bir yer. Etkileyici bir organizasyon olacak ve Milano'da tüm taraftarlarla buluşmayı sabırsızlıkla bekliyorum\"",
+                "img": "Resimler/MotoGP Haberler/1796727261419_IMG_1924.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 466,
                 "title": "LANDO NORRIS’E VERİLEN BEŞ SANİYELİK CEZA MCLAREN’İ ŞAMPİYONADA DÖRDÜNCÜLÜĞE İNDİRDİ",
                 "cat": "formula 1",
@@ -9273,16 +9283,6 @@ const APP_DATA = {
     },
     "motogp": {
         "news": [
-            {
-                "id": 468,
-                "title": "2027 FORMULA 1 SEZONU MİLANO’DA BAŞLIYOR: F1 THE SHOW VE ETKİNLİK TAKVİMİ AÇIKLANDI",
-                "cat": "motogp",
-                "date": "2026-12-08 13:54",
-                "content": "Formula 1, 2027 sezonunun resmi açılış organizasyonunu 18 Şubat’ta İtalya’nın Milano kentinde düzenleyecek. \"F1 The Show\" adıyla gerçekleştirilecek ana etkinlikte 22 pilot ile 11 takım patronu sahnede bir araya gelirken, yeni sezon araç tasarımlarının yanı sıra müzik ve eğlence gösterileri de izleyiciyle buluşacak. Organizasyonun biletleri ise 10 Aralık itibarıyla satışa sunulacak.<br><br>Unipol Dome’da yapılacak ana gösterinin çevresine yayılan yan etkinlikler, taraftarlara çok yönlü bir program sunacak. 18-20 Şubat tarihleri arasında Allianz MiCo fuar merkezinde kurulacak ücretsiz F1 FanFest alanında ziyaretçiler, takımları ve pilotları daha yakından tanıma, seriyi keşfetme ve interaktif alanlarda vakit geçirme imkânı bulacak.<br><br>17-20 Şubat günlerinde Milano Otomobil Kulübü binasında kapılarını açacak Casa F1 ise Formula 1 tarihine odaklanan bir sergi ile birlikte sosyalleşme alanı olarak kurgulanacak. Gösteri sunucuları, konuklar ve programın diğer ayrıntılarının önümüzdeki haftalarda duyurulması bekleniyor.<br><br>Formula 1 Başkanı ve CEO’su Stefano Domenicali, Milano’daki organizasyonun kapsamına dikkat çekerek şu ifadeleri kullandı:<br><br>\"F1 Live Milan, taraftarlar için özel bir etkinlik olacak. Her zaman insanları bir araya getirdik ve büyük projelerden çekinmedik. Şimdi ise taraftarlara üç gün boyunca farklı etkinlikler sunarak çıtayı daha da yükseltiyoruz. Binlerce kişi Formula 1'i daha yakından tanıma, perde arkasına göz atma ve sporun atmosferini hissetme fırsatı bulacak.\"<br><br>Domenicali, ana akşamın niteliğini ise şu sözlerle anlattı:<br><br>\"Etkinliğin en önemli bölümü, daha önce düzenlediğimiz organizasyonlardan hiçbirine benzemeyen, unutulmaz bir akşam olacak. Formula 1'in tamamı taraftarlar için bir araya gelecek; 22 pilotun ve 11 takım patronunun tamamı sahneye çıkacak. Müzisyenlerin, sanatçıların performansları ve başka eğlence etkinlikleri de izleyicileri bekliyor.\"<br><br>Şehrin seçilme nedenini de değerlendiren Domenicali, açıklamalarını şöyle tamamladı:<br><br>\"Milano; tutkuya, stile ve yaratıcılığa değer veren, kendine özgü atmosferi olan bir şehir. Formula 1 ile uzun yıllara dayanan bir bağı var. Bu nedenle 2027 sezonunu açmak ve bu tür etkinlikleri yeni bir seviyeye taşımak için ideal bir yer. Etkileyici bir organizasyon olacak ve Milano'da tüm taraftarlarla buluşmayı sabırsızlıkla bekliyorum\"",
-                "img": "Resimler/MotoGP Haberler/1796727261419_IMG_1924.jpeg",
-                "author": "Azra Şahin",
-                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
-            },
             {
                 "id": 467,
                 "title": "TOPRAK RAZGATLIOĞLU’NUN SAĞ OMUZ AMELİYATI SONRASI İYİLEŞME SÜRECİ OLUMLU İLERLİYOR",
