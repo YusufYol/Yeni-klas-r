@@ -9274,6 +9274,16 @@ const APP_DATA = {
     "motogp": {
         "news": [
             {
+                "id": 467,
+                "title": "TOPRAK RAZGATLIOĞLU’NUN SAĞ OMUZ AMELİYATI SONRASI İYİLEŞME SÜRECİ OLUMLU İLERLİYOR",
+                "cat": "motogp",
+                "date": "2026-12-08 12:08",
+                "content": "Endonezya’da yaşadığı kazada sağ omzundaki bağlarda ciddi hasar oluşan ve bu nedenle sezonu erken kapatmak zorunda kalan Toprak Razgatlıoğlu’nun ameliyat sonrası rehabilitasyon sürecinin yolunda gittiği bildirildi.<br><br>Tedavi programı kapsamında 26 Ekim’de İtalya’nın Milano kentinde ameliyat masasına yatan milli sporcunun operasyonunu Dr. Minola gerçekleştirdi. Dr. Minola, uygulanan cerrahi müdahalenin yalnızca zarar gören bağların onarımıyla sınırlı kalmadığını, omuzun ileride karşılaşabileceği yüksek yük ve zorlanmalara karşı daha dirençli hale gelmesi için bağ yapısının güçlendirilmesini de kapsadığını aktardı.<br><br>Ameliyatın ardından başlayan iyileşme döneminde olumlu bir tablo çizildiğini dile getiren Dr. Minola, omuz bölgesindeki kaynama ve doku toparlanmasının periyodik bilgisayarlı tomografi kontrolleriyle yakından izlendiğini ifade etti.<br><br>Kış arasını tamamen toparlanmaya odaklanarak geçiren ve rehabilitasyon çalışmalarını sürdüren Razgatlıoğlu’nun, takvimde herhangi bir pürüz çıkmaması durumunda ocak ayının ortası ile sonu arasında fiziksel antrenmanlara dönüş yapmayı planladığı kaydedildi.",
+                "img": "Resimler/MotoGP Haberler/1796720881970_IMG_1921.webp",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 450,
                 "title": "MOTOGP’DE 850CC DEVRİ RESMEN AÇILDI: VALENSİYA’DA İLK LİDER MARC MARQUEZ",
                 "cat": "motogp",
