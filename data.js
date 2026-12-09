@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 470,
+                "title": "2027 FORMULA 1 TÜRKİYE GRAND PRIX SEANS SAATLERİ NETLEŞTİ",
+                "cat": "formula 1",
+                "date": "2026-12-09 22:21",
+                "content": "Uluslararası Otomobil Federasyonu (FIA), 2027 Formula 1 Dünya Şampiyonası takviminin seans detaylarını resmî kanalları üzerinden paylaştı. Yapılan açıklamayla birlikte, uzun bir aranın ardından yeniden yarış takvimine dahil edilen ve 3 Ekim 2027 tarihinde koşulacak olan Türkiye Grand Prix'sinin hafta sonu programı da kesinlik kazandı.<br><br>İstanbul Park'ın ev sahipliği yapacağı yarış hafta sonunda pist üstü aksiyonu, 1 Ekim Cuma günü gerçekleştirilecek antrenman turlarıyla start alacak. Takımlar ve pilotlar, pist şartlarına uyum sağlamak adına ilk kez saat 13:30’da 1. antrenman seansı için piste çıkacak. Günün ikinci seansı olan 2. antrenman turları ise saat 17:00’de başlayacak.<br><br>Hafta sonunun ikinci günü olan 2 Ekim Cumartesi programında, yarış öncesi son ayarların yapılacağı 3. antrenman seansı saat 12:30’da koşulacak. Günün en kritik mücadelesi olan ve ana yarışın start dizilimini belirleyecek sıralama turları ise saat 16:00’da başlayacak.<br>Türk motor sporları tutkunlarının büyük bir heyecanla beklediği 2027 Formula 1 Türkiye Grand Prix ana yarışı, 3 Ekim Pazar günü saat 15:00’te verilecek start ile başlayacak.<br><br>2027 Formula 1 Türkiye GP Hafta Sonu Programı<br><br> 1 Ekim Cuma – 1. Antrenman Seansı: 13:30<br> 1 Ekim Cuma – 2. Antrenman Seansı: 17:00<br> 2 Ekim Cumartesi – 3. Antrenman Seansı: 12:30<br> 2 Ekim Cumartesi – Sıralama Turları: 16:00<br> 3 Ekim Pazar – Ana Yarış: 15:00",
+                "img": "Resimler/Formula 1 Haberler/1796844090511_IMG_1201.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 469,
                 "title": "VERSTAPPEN ABU DABİ’DE 12. VİRAJDAKİ GEÇİŞLERİNİN SIRRINI VE YAŞADIĞI SORUNU ANLATTI",
                 "cat": "formula 1",
