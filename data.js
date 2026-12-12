@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 471,
+                "title": "FIA’DAN GENÇ PİLOTLARA BÜYÜK ADIM: UYGUN FİYATLI FIA GLOBAL KART DUYURULDU, ELÇİLİK ANTONELLİ’NİN",
+                "cat": "formula 1",
+                "date": "2026-12-12 18:23",
+                "content": "FIA, Şanghay’da düzenlenen Genel Kurul Haftası kapsamında genç pilotların yarışlara katılım maliyetlerini yarıdan fazla aşağı çekmeyi hedefleyen FIA Global Kart projesini duyurdu. Yeni projenin marka yüzü ise 2026 Formula 1 dünya şampiyonu Kimi Antonelli oldu.<br><br>12 yaş ve üzeri sürücülerin yer alacağı ulusal şampiyonalar için geliştirilen FIA Global Kart’ın satış fiyatının 3.000 ile 4.000 euro aralığında konumlandırılması planlanıyor. Mevcut emsallerinin 7.000 ila 10.000 euro bandında seyrettiği düşünüldüğünde yeni model, başlangıç maliyetinde yüzde 50’nin üzerinde tasarruf sağlıyor. Fiyat yapısında şasi bileşenleri için 2.000 euro tavan belirlenirken, dört zamanlı motorlar için 1.000 euro, iki zamanlı motorlar için ise 2.000 euro tavsiye edilen motor bedeli öne çıkıyor.<br><br>FIA tarafından belirlenen teknik tasarımlar doğrultusunda dünya genelindeki yetkili üreticiler tarafından imal edilecek araçların, temel aksamları, standartlara uygun gövdesi ve fren donanımıyla yarışa hazır şekilde teslim edilmesi öngörülüyor. İmalat sürecinin 2027’nin ilk aylarında başlaması, ilk ulusal organizasyonların ise aynı yıl içinde hayata geçirilmesi hedefleniyor. Ulusal otomobil sporları federasyonları, FIA’nın sportif ve teknik kuralları çerçevesinde bu araçlarla kendi şampiyonalarını organize edebilecek.<br><br>2020 ve 2021 yıllarında OK sınıfında üst üste FIA Karting Avrupa Şampiyonluğu elde eden ve 2026 sezonunda F1 şampiyonluğuna uzanan Kimi Antonelli, projenin küresel elçisi olarak görevlendirildi. Antonelli, kartingin sürücü gelişimindeki yerine dikkat çekerek şu değerlendirmede bulundu:<br><br>“Karting, her pilotun ilk adımı attığı ve motor sporlarının temelini öğrendiği yer; ben de bugün hâlâ bu disipline büyük tutku duyuyorum. FIA Global Kart, yarışma giderlerini ciddi oranda düşürerek yeni neslin piste çıkmasına ve benim yaşadığım motor sporları sevgisini kazanmasına imkân tanıyacak çok güçlü bir adım. Bu projede yer almaktan mutluluk duyuyorum ve en kısa sürede bir FIA Global Kart’ın direksiyonuna geçmek istiyorum.”<br><br>FIA Başkanı Mohammed Ben Sulayem ise projenin yalnızca bütçeleri rahatlatmakla kalmayıp ulusal şampiyonaların tabana yayılmasını da destekleyeceğini belirtti. Ben Sulayem, genç sürücülerin aileleri üzerindeki finansal yükü hafifletmek ve eğitim düzenini korumak adına atılan bu adımın, uluslararası yarışlarda dört günlük etkinlik sınırı ve yurt dışı yarışlar için sekiz yaş sınırı gibi düzenlemelerin devamı niteliğinde olduğunu vurguladı.",
+                "img": "Resimler/Formula 1 Haberler/1797089029975_IMG_2011.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 470,
                 "title": "2027 FORMULA 1 TÜRKİYE GRAND PRIX SEANS SAATLERİ NETLEŞTİ",
                 "cat": "formula 1",
