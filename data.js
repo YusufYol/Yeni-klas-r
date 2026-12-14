@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 472,
+                "title": "FERRARI'DE VASSEUR DÖNEMİ SONA ERDİ: TAKIMIN BAŞINA GEÇİCİ OLARAK BENEDETTO VIGNA GEÇTİ",
+                "cat": "formula 1",
+                "date": "2026-12-14 12:45",
+                "content": "Formula 1'in köklü takımlarından Scuderia Ferrari HP'de sürpriz bir ayrılık yaşandı. İtalyan ekibi, 14 Aralık Pazartesi günü yaptığı resmi açıklamayla Takım Patronu ve Genel Müdürü Fred Vasseur'ün görevinden istifa ettiğini duyurdu. Ayrılığın derhal yürürlüğe girdiği belirtilirken, takımın geçici yönetimi Ferrari CEO'su Benedetto Vigna'ya devredildi.<br><br>Ferrari tarafından paylaşılan resmi duyuruda, Vasseur'ün Scuderia Ferrari HP Takım Patronluğu ve Genel Müdürlüğü görevlerinden ayrılma kararının kabul edildiği bildirildi. Açıklamaya göre Ferrari CEO'su Benedetto Vigna, derhal geçerli olmak üzere takımın geçici sorumluluğunu üstlenecek ve 2027 Formula 1 sezonuna yönelik tüm hazırlık sürecini yakından denetleyecek.<br><br>İtalyan ekibi, yeni takım patronunu belirlemek üzere iç ve dış adayların değerlendirileceği seçim sürecini hemen başlattığını ve yeni ismin 2027 Formula 1 Dünya Şampiyonası başlamadan önce açıklanmasının hedeflendiğini kaydetti.<br><br>Maranello'daki görevinden ayrılan 58 yaşındaki Fransız yönetici, kararını kişisel nedenlerle aldığını ifade etti:<br><br>\"Scuderia Ferrari HP'nin başında geçirdiğim dört yılın ardından, kişisel nedenlerle Maranello'daki profesyonel yolculuğumu sonlandırma kararı aldım. Ferrari'ye bana duyduğu güven, birlikte çalışma ayrıcalığına eriştiğim herkes ve destekleri için Tifosi'ye teşekkür etmek istiyorum. Bu deneyimi yanımda götüreceğim ve Scuderia Ferrari'ye gelecekte en iyisini diliyorum.\"<br><br>Ferrari Başkanı John Elkann ise Vasseur'e dört yıllık emeği için teşekkür ederek kararını saygıyla karşıladıklarını ve yeni döneminde başarı dilediklerini belirtti. Elkann ayrıca takım çalışanlarının yetkinliğine olan güvenini vurgularken, taraftarların şampiyonluk beklentisinin bilincinde olduklarını ve 2027 hazırlıklarına aynı tutkuyla devam edeceklerini dile getirdi.",
+                "img": "Resimler/Formula 1 Haberler/1797241555810_IMG_2030.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 471,
                 "title": "FIA’DAN GENÇ PİLOTLARA BÜYÜK ADIM: UYGUN FİYATLI FIA GLOBAL KART DUYURULDU, ELÇİLİK ANTONELLİ’NİN",
                 "cat": "formula 1",
