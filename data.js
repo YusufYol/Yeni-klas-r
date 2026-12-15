@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 474,
+                "title": "CHARLES LECLERC'TEN FRED VASSEUR'E DUYGUSAL VEDA: \"HEM KİŞİSEL HEM DE PROFESYONEL OLARAK ÇOK ÖZEL BİR ROL OYNADIN\"",
+                "cat": "formula 1",
+                "date": "2026-12-15 20:04",
+                "content": "Ferrari takım patronluğu görevinden 14 Aralık 2026 tarihinde kişisel nedenlerle istifa eden Fred Vasseur'ün ayrılığının ardından pilot Charles Leclerc, sosyal medya hesabından paylaştığı mesajla Fransız yöneticiye veda etti. Leclerc, kariyerinin erken dönemlerinden Ferrari ile yaşadığı başarılara kadar uzanan süreçte Vasseur'ün kendisine olan desteğini ve takım için verdiği emeği vurguladı.<br><br>Leclerc, paylaşımında şu ifadelere yer verdi:<br><br>\"Fred, hayatımda hem kişisel hem de profesyonel olarak çok özel bir rol oynadın. Kariyerimin ilk günlerinden kırmızı tulumla yaşadığım en güzel anlara kadar bana her zaman inandın ve benim için bir akıl hocası oldun. Ferrari'yi yeniden zirveye taşımak için kalbini ve ruhunu ne kadar ortaya koyduğunu ilk elden gördüm. Yıllar boyunca bu takım ve benim için yaptığın her şey için teşekkür ederim. Paylaştığımız yolculuk için her zaman minnettar kalacağım. Merci Fred.\"<br><br>Vasseur ile Leclerc'in yolları, Leclerc'in Formula 1'deki ilk sezonu olan 2018'de Vasseur'ün Sauber takım patronluğu döneminde kesişmişti. İkilinin birlikteliği, 2023 sezonunda Vasseur'ün Mattia Binotto'nun yerine Ferrari takım patronu ve genel menajeri olmasıyla Maranello'da devam etti. Böylece iki isim Formula 1'de dokuz sezonluk (2018 Sauber ve 2023–2026 Ferrari) bir ortak geçmişi geride bıraktı.<br><br>Vasseur yönetimindeki dört sezonda Ferrari, Formula 1'de sekiz Grand Prix galibiyeti ve 51 podyum elde ederken, takımlar ve pilotlar dünya şampiyonluğu hasretini dindiremedi. İtalyan ekip bu süreçte takımlar klasmanında 2023'te üçüncü, 2024'te ikinci, 2025'te dördüncü ve 2026'da ise Mercedes'in ardından ikinci sırada yer aldı. Leclerc, Vasseur'ün Ferrari dönemindeki yarış galibiyetlerine 2024'te üç ve 2026 Silverstone'da bir zaferle katkı sağladı.<br><br>Ferrari'nin markalar şampiyonluğundaki son zaferi 2008'de, pilotlar şampiyonluğundaki son zaferi ise 2007'de Kimi Räikkönen ile gelmişti. Vasseur'ün ayrılığının ardından yeni takım patronu arayışı başlarken, takımın yönetimini geçici olarak Ferrari CEO'su Benedetto Vigna devraldı.",
+                "img": "Resimler/Formula 1 Haberler/1797354250376_IMG_2042.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 472,
                 "title": "FERRARI'DE VASSEUR DÖNEMİ SONA ERDİ: TAKIMIN BAŞINA GEÇİCİ OLARAK BENEDETTO VIGNA GEÇTİ",
                 "cat": "formula 1",
