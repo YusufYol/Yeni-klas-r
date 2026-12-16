@@ -2,6 +2,16 @@ const APP_DATA = {
     "formula 1": {
         "news": [
             {
+                "id": 475,
+                "title": "ESKİ HONDA YÖNETİCİSİ ASAKI'DEN DİKKAT ÇEKEN UYARI: HONDA F1'DEN ÇEKİLMEK ZORUNDA KALABİLİR",
+                "cat": "formula 1",
+                "date": "2026-12-16 15:04",
+                "content": "Honda'nın eski yarış departmanı yöneticisi Yasuaki Asaki, Japon otomobil devinin Formula 1'deki mevcut gidişatı ve Aston Martin ile sürdürdüğü ortaklık hakkında çarpıcı değerlendirmelerde bulundu. 2023 yılında markadaki görevine veda eden Asaki, güç ünitesi tarafında yaşanan durgunluğun ciddi bir ayrılık senaryosunu beraberinde getirebileceğini savundu.<br>Mevcut iş birliğinin gidişatına dair kuşkularını dile getiren deneyimli isim, sezon boyunca güç ünitesinin geliştirilmesi noktasında somut bir adım atılamadığına dikkat çekti. Asaki'ye göre bu teknik tıkanıklık, Aston Martin cephesinde Honda'ya duyulan güvenin sarsılmasına yol açabilir.<br>Gridde başka bir takıma motor tedarik etmeyen Honda'nın tek müşterisini kaybetme riskiyle karşı karşıya olduğunu vurgulayan eski yönetici, olası bir güven kaybının markayı şampiyonadan çekilmeye mecbur bırakabileceğini belirtti.<br>Yasuaki Asaki, konuya ilişkin görüşlerini şu sözlerle aktardı:<br><br>\"Honda, Formula 1'den ayrılmak zorunda kalabilir. Öyle bir noktaya gelebilirler ki başka seçenekleri kalmayabilir. Sezon boyunca güç ünitesinin geliştirilmesinde herhangi bir ilerleme kaydedemediler. Aston Martin'in sonunda Honda'ya olan güvenini kaybetmesi oldukça olası. Başka müşterileri de olmadığı için Honda, dünya şampiyonasından ayrılmak zorunda kalabilir. Honda'nın bugün içinde bulunduğu durumun oldukça zor olduğunu düşünüyorum. Bu krizden çıkmak kolay olmayacak.\"",
+                "img": "Resimler/Formula 1 Haberler/1797422639954_IMG_2057.jpeg",
+                "author": "Azra Şahin",
+                "authorImg": "Resimler/Haber Yazarı Fotoğrafları/Azra Şahin.png"
+            },
+            {
                 "id": 474,
                 "title": "CHARLES LECLERC'TEN FRED VASSEUR'E DUYGUSAL VEDA: \"HEM KİŞİSEL HEM DE PROFESYONEL OLARAK ÇOK ÖZEL BİR ROL OYNADIN\"",
                 "cat": "formula 1",
